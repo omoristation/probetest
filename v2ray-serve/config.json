@@ -155,7 +155,7 @@
         "node_online_log": 1,
         "user_traffic_log": 0,
         "proxy_tcp": 0,
-        "connLimit": 50,
+        "connLimit": 30,
         "connIdle": 2,
         "connPenalty": 0.2,
         "connPenaltyChecks": 2,
