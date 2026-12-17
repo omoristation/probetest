@@ -98,6 +98,12 @@
                 "outboundTag": "block",
                 "type": "field"
             }, {
+                "domain": [
+                    "geosite:category-public-tracker"
+                ],
+                "outboundTag": "block",
+                "type": "field"
+            }, {
                 "user": [
                     "1:1:100@a.com"
                 ],
